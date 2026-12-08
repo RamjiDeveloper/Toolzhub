@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 50 50">
+
+  <!-- Background -->
+  <rect x="3" y="3" width="44" height="44" rx="6" fill="#2563EB"></rect>
+
+  <!-- Document -->
+  <path d="M11 7h19l8 8v28H11z" fill="#FFF"></path>
+
+  <!-- Fold -->
+  <path d="M30 7v9h8z" fill="#2563EB"></path>
+
+  <!-- Text lines -->
+  <rect x="16" y="21" width="17" height="2.5" rx="1" fill="#2563EB"></rect>
+
+  <rect x="16" y="27" width="17" height="2.5" rx="1" fill="#2563EB"></rect>
+
+  <rect x="16" y="33" width="11" height="2.5" rx="1" fill="#2563EB"></rect>
+
+  <!-- AI Spark -->
+  <path d="M39 25l1.2 3.3L44 30l-3.8 1.7L39 35l-1.2-3.3L34 30l3.8-1.7z" fill="#FFF"></path>
+
+</svg>

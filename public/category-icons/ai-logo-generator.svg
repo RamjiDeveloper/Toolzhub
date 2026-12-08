@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 50 50">
+
+  <!-- Background -->
+  <rect x="3" y="3" width="44" height="44" rx="6" fill="#7C3AED"></rect>
+
+  <!-- Logo shape -->
+  <circle cx="25" cy="24" r="13" fill="#FFF"></circle>
+
+  <!-- Star / AI symbol -->
+  <path d="M25 13l2.7 7.3L35 23l-7.3 2.7L25 33l-2.7-7.3L15 23l7.3-2.7z" fill="#7C3AED"></path>
+
+  <!-- Small AI spark -->
+  <path d="M37 10l1.2 3.3L42 15l-3.8 1.7L37 20l-1.2-3.3L32 15l3.8-1.7z" fill="#FFF"></path>
+
+</svg>

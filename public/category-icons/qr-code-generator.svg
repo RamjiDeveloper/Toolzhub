@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 50 50">
+
+  <!-- Background -->
+  <rect x="3" y="3" width="44" height="44" rx="6" fill="#7C3AED"></rect>
+
+  <!-- QR Code -->
+  <g fill="#FFF">
+
+    <!-- Top Left -->
+    <rect x="9" y="9" width="13" height="13" rx="1"></rect>
+    <rect x="12" y="12" width="7" height="7" fill="#7C3AED"></rect>
+
+    <!-- Top Right -->
+    <rect x="28" y="9" width="13" height="13" rx="1"></rect>
+    <rect x="31" y="12" width="7" height="7" fill="#7C3AED"></rect>
+
+    <!-- Bottom Left -->
+    <rect x="9" y="28" width="13" height="13" rx="1"></rect>
+    <rect x="12" y="31" width="7" height="7" fill="#7C3AED"></rect>
+
+    <!-- QR Pattern -->
+    <rect x="27" y="27" width="5" height="5"></rect>
+    <rect x="35" y="27" width="5" height="5"></rect>
+    <rect x="27" y="35" width="5" height="5"></rect>
+    <rect x="35" y="35" width="5" height="5"></rect>
+    <rect x="32" y="32" width="4" height="4"></rect>
+
+  </g>
+
+  <!-- Generate Plus -->
+  <circle cx="39" cy="40" r="7" fill="#FFF"></circle>
+  <path d="M39 36v8M35 40h8" stroke="#7C3AED" stroke-width="2" stroke-linecap="round"></path>
+
+</svg>

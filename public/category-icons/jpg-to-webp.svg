@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 50 50">
+
+  <rect x="3" y="3" width="44" height="44" rx="6" fill="#06B6D4"></rect>
+
+  <!-- Image -->
+  <rect x="8" y="8" width="28" height="28" rx="3" fill="#FFF"></rect>
+
+  <circle cx="15" cy="15" r="3" fill="#06B6D4"></circle>
+
+  <path d="M9 32l7-9 5 5 5-6 9 10z" fill="#06B6D4"></path>
+
+  <!-- WebP -->
+  <rect x="27" y="28" width="14" height="11" rx="2" fill="#FFF"></rect>
+
+  <text x="29" y="36" font-family="Arial" font-size="5.5" font-weight="bold" fill="#06B6D4">WEBP</text>
+
+</svg>

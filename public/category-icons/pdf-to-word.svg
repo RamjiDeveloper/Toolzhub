@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 50 50">
+  <rect x="3" y="3" width="44" height="44" rx="6" fill="#2563EB"></rect>
+
+  <path fill="#FFF" d="M10 8h19l9 9v25H10z"></path>
+  <path fill="#2563EB" d="M29 8v10h9z"></path>
+
+  <text x="15" y="33" font-family="Arial" font-size="15" font-weight="bold" fill="#FFF">W</text>
+</svg>

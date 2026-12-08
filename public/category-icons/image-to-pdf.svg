@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 50 50">
+
+  <rect x="3" y="3" width="44" height="44" rx="6" fill="#EC4899"></rect>
+
+  <!-- Image -->
+  <rect x="8" y="8" width="27" height="25" rx="3" fill="#FFF"></rect>
+  <circle cx="15" cy="15" r="3" fill="#EC4899"></circle>
+  <path d="M9 30l7-8 5 5 4-4 8 7z" fill="#EC4899"></path>
+
+  <!-- PDF -->
+  <path fill="#FFF" d="M27 23h11l5 5v13H27z"></path>
+  <path fill="#EC4899" d="M38 23v6h5z"></path>
+
+  <text x="29" y="37" font-family="Arial" font-size="6" font-weight="bold" fill="#EC4899">PDF</text>
+
+</svg>

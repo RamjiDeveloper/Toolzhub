@@ -1,0 +1,49 @@
+@import "tailwindcss";
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+
+/* Category menu horizontal scroll */
+
+.category-scroll {
+    scrollbar-width: none;
+    -ms-overflow-style: none;
+}
+
+.category-scroll::-webkit-scrollbar {
+    display: none;
+}
+
+.responsive-padding {
+    padding: 30px 50px;
+}
+
+
+/* Tablet */
+
+@media (max-width: 768px) {
+    .responsive-padding {
+        padding: 24px 32px;
+    }
+}
+
+
+/* Mobile */
+
+@media (max-width: 480px) {
+    .responsive-padding {
+        padding: 16px 12px;
+    }
+}
