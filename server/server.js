@@ -5,6 +5,7 @@ import cors from "cors";
 import path from "node:path";
 
 import aiRoutes from "./routes/aiRoutes.js";
+import ipynbRoutes from "./routes/ipynbRoutes.js";
 
 const app = express();
 const PORT = process.env.PORT || 5000;
@@ -15,6 +16,7 @@ app.use(cors({
 }));
 
 app.use(express.json({ limit: "2mb" }));
+
 
 // Static generated images
 app.use(
@@ -31,8 +33,9 @@ app.get("/", (req, res) => {
 });
 
 // AI routes
-app.use("/generated", express.static("public/generated"));
+// app.use("/generated", express.static("public/generated"));
 app.use("/api/ai", aiRoutes);
+app.use("/api/ipynb", ipynbRoutes);
 
 // 404
 app.use((req, res) => {

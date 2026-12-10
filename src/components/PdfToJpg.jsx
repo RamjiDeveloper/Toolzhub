@@ -166,7 +166,7 @@ function PdfToJpg() {
     if (inputRef.current) inputRef.current.value = "";
   };
 
-  return (
+  return ( 
     <main className="min-h-screen bg-slate-50" style={{ padding: "64px 20px" }}>
       <div className="w-full flex flex-col items-center justify-center gap-9">
         <header className="text-center flex flex-col items-center justify-center gap-3.5">

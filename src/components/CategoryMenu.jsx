@@ -200,6 +200,11 @@ const menuCategories = [
         path: "/tools/developer/css",
         icon: "/category-icons/css-formatter.svg",
       },
+      {
+        name: "IPYNB Converter",
+        path: "/tools/developer/ipynb-converter",
+        icon: "/category-icons/ipynb.svg",
+      },
     ],
   },
 

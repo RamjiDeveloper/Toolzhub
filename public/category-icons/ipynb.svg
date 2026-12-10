@@ -1,0 +1,14 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+  <defs>
+    <linearGradient id="blue" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2563EB"></stop>
+      <stop offset="100%" stop-color="#06B6D4"></stop>
+    </linearGradient>
+  </defs>
+  <rect x="25" y="15" width="150" height="170" rx="25" fill="#14294A" stroke="#315B91" stroke-width="2"></rect>
+  <path d="M65 42h48l27 27v67H65z" fill="url(#blue)" stroke="#93C5FD" stroke-width="2"></path>
+  <path d="M113 42v28h27" fill="none" stroke="#DBEAFE" stroke-width="3"></path>
+  <path d="M82 91h40M82 105h40M82 119h25" stroke="#E0F2FE" stroke-width="5" stroke-linecap="round"></path>
+  <text x="100" y="160" text-anchor="middle" fill="#FFFFFF" font-size="17" font-weight="700" letter-spacing="2">IPYNB</text>
+</svg>
